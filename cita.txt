@@ -1,15 +1,8 @@
-Nama Lengkap = Johan Suryo Prayogo
-Usia = 42
-Jurusan =Teknik Informatika
+Nama Lengkap = Zidhan Syahrul Ramadhan
+Usia = 22
+Jurusan = Rekayasa PErangkat Lunak
 Bahasa Pemrograman = C++, Java, PHP, Javascript
 
 Resolusi : 
-- Ingin melanjutkan S3 dengan beasiswa
-- Menguasai Bahasa Pemrograman Rust
-- Ingin punya usaha di bidang Teknologi (SaaS)
-
-Nama Lengkap = Syafi Ma'arif R.H
-Usia = 21
-Jurusan = 42
-jurusan = Rekayasa Perangkat Lunak
-Pengalaman = Live 2D Cubism, Junior programer, Make Original Character
+- Mungkin tidak ingin melanjutkian pendidikan, hehe. Karena persaingan berat dan susah wkwk
+- Tidak Menguasai Bahasa Pemrograman apapun
