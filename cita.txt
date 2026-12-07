@@ -7,3 +7,9 @@ Resolusi :
 - Ingin melanjutkan S3 dengan beasiswa
 - Menguasai Bahasa Pemrograman Rust
 - Ingin punya usaha di bidang Teknologi (SaaS)
+
+Nama Lengkap = Syafi Ma'arif R.H
+Usia = 21
+Jurusan = 42
+jurusan = Rekayasa Perangkat Lunak
+Pengalaman = Live 2D Cubism, Junior programer, Make Original Character
